@@ -1,0 +1,21 @@
+# 运行产物（车机上产生的日志、截图、证据帧）
+*.log
+*.log.1
+*.png
+*.jpg
+screenshots/
+/tmp/
+
+# 部署/标定过程中的本地文件
+*.bak-*
+*.new
+frame.png
+mon_req.json
+sl_body.json
+sl_loc.txt
+
+# 编辑器/系统
+.DS_Store
+Thumbs.db
+*.swp
+__pycache__/
